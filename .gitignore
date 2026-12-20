@@ -1,5 +1,4 @@
 build/
-.gpu-quest/
 *.vvp
 *.vcd
 node_modules/
